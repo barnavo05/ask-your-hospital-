@@ -1,0 +1,7 @@
+hospital.db
+readmission_model.joblib
+.env
+venv/
+__pycache__/
+*.pyc
+.claude/
