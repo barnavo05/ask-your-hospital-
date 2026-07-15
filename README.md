@@ -40,8 +40,6 @@ flowchart LR
 
 ## Screenshots
 
-*Add your own screenshots below — drop PNGs into a `screenshots/` folder and update the paths.*
-
 ### Ask Your Hospital
 ![Ask Your Hospital chat tab](screenshots/chat-tab.png)
 
@@ -53,7 +51,8 @@ flowchart LR
 **1. Clone and enter the repo**
 
 ```bash
-cd ask-your-hospital
+git clone https://github.com/barnavo05/ask-your-hospital-.git
+cd ask-your-hospital-
 ```
 
 **2. Create and activate a virtual environment**
