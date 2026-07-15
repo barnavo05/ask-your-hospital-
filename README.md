@@ -51,8 +51,8 @@ flowchart LR
 **1. Clone and enter the repo**
 
 ```bash
-git clone https://github.com/barnavo05/ask-your-hospital-.git
-cd ask-your-hospital-
+git clone https://github.com/barnavo05/ask-your-hospital.git
+cd ask-your-hospital
 ```
 
 **2. Create and activate a virtual environment**
